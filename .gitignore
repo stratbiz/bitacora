@@ -1,0 +1,5 @@
+# Archivos que crea macOS en discos exFAT
+.DS_Store
+.Spotlight-V100
+.Trashes
+._*
